@@ -92,7 +92,7 @@ public class Main {
 
         UIRenderer.renderComponent(mainWindow);
         UIRenderer.showComponentTree(mainWindow);
-        // UIRenderer.printComponentStats(mainWindow);
+        UIRenderer.printComponentStatus(mainWindow);
     }
 
     private static void demonstrateDynamicManipulation() {
